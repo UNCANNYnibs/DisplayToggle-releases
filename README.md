@@ -18,6 +18,8 @@ Unplugging cables every time was a chore. Video switchers add lag and cost money
 - **Show Only This Display** leaves one display on and turns the rest off.
 - **Turn On All** brings everything back, including mirroring.
 - Change resolution and refresh rate, and start or stop mirroring.
+- Mirrored displays: Show Only and Turn Off ask whether to turn the mirrored display off too, or keep it on without mirroring.
+- Optional **Confirm After Turning Displays Off** (off by default): after Turn Off or Show Only, a window on every display that is on asks whether to keep the setup, and turns everything back on after 10 seconds if you don't answer. Useful with a dummy display or older monitors that don't respond consistently to input changes. If you use a dummy display, keep remote desktop running so you can click Keep from another device.
 - Optional Launch at Login.
 
 ## Safety
@@ -31,7 +33,7 @@ Turning screens off is only useful if you can always get them back.
 
 ## Known bugs
 
-None. Email [support@float-on.dev](mailto:support@float-on.dev) to report any bugs.
+No known bugs. If you find one, email [support@float-on.dev](mailto:support@float-on.dev).
 
 ## Privacy
 
