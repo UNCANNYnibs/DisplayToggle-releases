@@ -2,7 +2,7 @@
 
 Turn a Mac display off and back on without unplugging it. A free menu bar app for macOS 13 or later, from [Float-On](https://float-on.dev/displaytoggle).
 
-**First release coming soon.** Downloads will appear under [Releases](../../releases).
+**Download the latest version from [Releases](../../releases/latest).** Each release has a SHA-256 checksum file.
 
 ## What it does
 
