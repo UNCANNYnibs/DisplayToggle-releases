@@ -4,6 +4,8 @@ Turn a Mac display off and back on without unplugging it. A free menu bar app fo
 
 **Download the latest version from [Releases](../../releases/latest).** Each release has a SHA-256 checksum file.
 
+![Opening the menu, choosing Show Only This Display so the other screens go dark, then Turn On All](img/demo.gif)
+
 ## Why I made it
 
 I wanted one desk for coding on a Mac and gaming on a PC, switching monitors between them. Windows can turn a display off or mirror it from its settings. A Mac keeps every connected monitor on until you unplug it.
