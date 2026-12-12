@@ -4,7 +4,7 @@ Turn a Mac display off and back on without unplugging it. A free menu bar app fo
 
 **Download the latest version from [Releases](../../releases/latest).** Each release has a SHA-256 checksum file.
 
-![Opening the menu, choosing Show Only This Display so the other screens go dark, then Turn On All](img/demo.gif)
+![Opening the menu, choosing Show Only This Display, answering the question about the mirrored display, then Turn On All](img/demo.gif)
 
 ## Why I made it
 
