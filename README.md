@@ -4,6 +4,12 @@ Turn a Mac display off and back on without unplugging it. A free menu bar app fo
 
 **Download the latest version from [Releases](../../releases/latest).** Each release has a SHA-256 checksum file.
 
+## Why I made it
+
+I wanted one desk for coding on a Mac and gaming on a PC, switching monitors between them. Windows can turn a display off or mirror it from its settings. A Mac keeps every connected monitor on until you unplug it.
+
+Unplugging cables every time was a chore. Video switchers add lag and cost money. I wanted something small and simple that does what Windows already does, so I made DisplayToggle.
+
 ## What it does
 
 - Turn any display off or on from the menu bar.
