@@ -24,8 +24,8 @@ Unplugging cables every time was a chore. Video switchers add lag and cost money
 
 Turning screens off is only useful if you can always get them back.
 
-- **Quitting** turns every display back on.
-- **Logging out or restarting** always restores everything. Changes last only for the current login.
+- **Quitting** turns your displays back on. If one can't be turned on, DisplayToggle asks before it quits.
+- **Logging out or restarting** restores everything, because changes last only for the current login.
 - **Unplugging** a display that's on turns the others back on.
 - The last display that's on can't be turned off from the menu.
 
