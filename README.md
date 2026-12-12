@@ -21,6 +21,10 @@ Turning screens off is only useful if you can always get them back.
 - **Unplugging** a display that's on turns the others back on.
 - The last display that's on can't be turned off from the menu.
 
+## Known bugs
+
+None. Email [support@float-on.dev](mailto:support@float-on.dev) to report any bugs.
+
 ## Privacy
 
 DisplayToggle collects nothing and sends nothing. It only changes your display setup, on this Mac.
